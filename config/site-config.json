@@ -1,0 +1,208 @@
+{
+  "company": {
+    "name": "ARSNR ENTERPRISES",
+    "gstn": "36ACKFA5940M1ZZ",
+    "tagline": "Powering Excellence with Electrical Engineering Expertise",
+    "motto": "Empowering Genuine Service"
+  },
+  "contact": {
+    "emails": ["info.arsnr@gmail.com"],
+    "phones": ["63040 81212", "86397 52083", "93466 17366"],
+    "headOffice": {
+      "address": "H.No. 1-21/1, Yelgur Rangampet, Beside Pochamma Temple, Sangem Mandal, Warangal Dist., Telangana – 506330"
+    },
+    "branchOffice": {
+      "address": "2-69/1, Aravind Nagar, Nagaram, Hyderabad–Secunderabad – 500083, India"
+    },
+    "social": {
+      "facebook": "",
+      "instagram": "",
+      "linkedin": ""
+    }
+  },
+  "tabs": [
+    { "id": "home", "title": "Home", "enabled": true, "path": "/" },
+    { "id": "about", "title": "About Us", "enabled": true, "path": "/about-us" },
+    { "id": "products", "title": "Products", "enabled": true, "path": "/products", "dropdown": false },
+    { "id": "downloads", "title": "Downloads", "enabled": false, "path": "/downloads" },
+    { "id": "services", "title": "Services", "enabled": true, "path": "/services" },
+    { "id": "customers", "title": "Customers", "enabled": true, "path": "/customers" },
+    { "id": "contact", "title": "Contact Us", "enabled": true, "path": "/contact-us" }
+  ],
+  "products": [
+    {
+      "id": "elmeasure",
+      "title": "Energy Management Solutions",
+      "enabled": true,
+      "path": "/elmeasure",
+      "description": "Advanced energy monitoring and metering systems for industries, IT parks, commercial complexes, and residential buildings."
+    },
+    {
+      "id": "c-s-electric",
+      "title": "Power Protection & Control",
+      "enabled": true,
+      "path": "/c-s-electric",
+      "description": "Reliable power systems including AMF (Auto Mains Failure) and synchronization panels for power plants and industrial setups."
+    },
+    {
+      "id": "power-flex",
+      "title": "Wires & Cables",
+      "enabled": true,
+      "path": "/power-flex-wires-cables",
+      "description": "Durable, high-quality wires and cables designed for long-lasting performance in industrial and residential installations."
+    },
+    {
+      "id": "vguard",
+      "title": "Power & Water Solutions",
+      "enabled": true,
+      "path": "/vguard",
+      "description": "Complete range of solutions including voltage stabilizers, inverters, water heaters, pumps, fans, and switchgears."
+    },
+    {
+      "id": "neptune",
+      "title": "Industrial Plugs & Sockets",
+      "enabled": true,
+      "path": "/neptune",
+      "description": "Rugged, high-performance industrial plugs, sockets, and distribution boxes for demanding applications."
+    },
+    {
+      "id": "trinity-touch",
+      "title": "Electrical Enclosures",
+      "enabled": true,
+      "path": "/trinity-touch",
+      "description": "High-quality electrical panels, enclosures, cable trays, and automation components for industrial setups."
+    },
+    {
+      "id": "retail-products",
+      "title": "Retail Products",
+      "enabled": true,
+      "path": "/retail-products",
+      "description": "Powering Everyday Living with Smarter Electricals."
+    }
+  ],
+  "meta": {
+    "defaultTitle": "ARSNR ENTERPRISES - Powering Excellence with Electrical Engineering Expertise",
+    "defaultDescription": "ARSNR Enterprises is a premier Electrical Techno-Commercial Trading and Engineering Solution Provider based in Hyderabad, offering end-to-end Electrical Design, Supply, Installation, Testing, and Commissioning services.",
+    "pages": {
+      "home": {
+        "title": "ARSNR ENTERPRISES - Powering Excellence with Electrical Engineering Expertise",
+        "description": "Premier Electrical Techno-Commercial Trading and Engineering Solution Provider offering HT/LT electrical systems, panel manufacturing, and comprehensive electrical services across India."
+      },
+      "about": {
+        "title": "About Us - ARSNR ENTERPRISES",
+        "description": "Learn about ARSNR Enterprises - a trusted electrical engineering solutions provider with in-house manufacturing, technical expertise, and partnerships with leading OEMs."
+      },
+      "services": {
+        "title": "Services - ARSNR ENTERPRISES",
+        "description": "Comprehensive electrical services including HT/LT systems, panel manufacturing, testing & commissioning, maintenance, and energy optimization solutions."
+      },
+      "downloads": {
+        "title": "Downloads - ARSNR ENTERPRISES",
+        "description": "Download product catalogs, brochures, and technical documentation from ARSNR Enterprises and our partner brands."
+      },
+      "customers": {
+        "title": "Our Customers - ARSNR ENTERPRISES",
+        "description": "Trusted by leading industries across Power & Energy, Cement & Steel, Pharmaceuticals, IT Parks, and more."
+      },
+      "contact": {
+        "title": "Contact Us - ARSNR ENTERPRISES",
+        "description": "Get in touch with ARSNR Enterprises for all your electrical engineering needs. Located in Hyderabad and Warangal, Telangana."
+      }
+    }
+  },
+  "homepage": {
+    "hero": {
+      "title": "We Are Powering",
+      "subtitle": "Industries, Homes & Businesses",
+      "cta": "Know More"
+    },
+    "whyUs": {
+      "title": "Why Us",
+      "heading": "Why Choose ARSNR Enterprises?",
+      "content": "ARSNR Enterprises is a leading provider of Electrical Techno-Commercial Trading and Engineering Solutions. We bring together engineering expertise, quality products, and end-to-end support to deliver reliable, cost-effective, and future-ready solutions.",
+      "points": [
+        "Licensed & ISO Certified Electrical Contractor",
+        "In-house Design, Engineering & Manufacturing",
+        "Channel Partnership with Leading OEMs",
+        "Experienced & Skilled Engineering Team",
+        "End-to-End Project Execution",
+        "Timely Completion & Cost Efficiency",
+        "24×7 Maintenance & After-Sales Support"
+      ]
+    },
+    "products": {
+      "title": "Our Products"
+    }
+  },
+  "sections": {
+    "about": {
+      "title": "About Us",
+      "heading": "ARSNR ENTERPRISES - POWERING EXCELLENCE WITH ELECTRICAL ENGINEERING EXPERTISE",
+      "content": "ARSNR Enterprises is a premier Electrical Techno-Commercial Trading and Engineering Solution Provider based in Hyderabad, offering end-to-end Electrical Design, Supply, Installation, Testing, and Commissioning (SITC) services across India. We specialize in HT (High Tension) and LT (Low Tension) electrical systems, providing complete turnkey solutions for industrial, commercial, infrastructure, and institutional projects."
+    },
+    "visionMission": {
+      "title": "Vision & Mission",
+      "mission": {
+        "title": "Mission",
+        "content": "To deliver safe, efficient, and sustainable electrical systems through innovation, technology, and customer-centric engineering excellence."
+      },
+      "vision": {
+        "title": "Vision",
+        "content": "To be recognized as a trusted partner in electrical engineering, powering industries with intelligent, reliable, and energy-efficient solutions."
+      }
+    }
+  },
+  "channelPartners": [
+    {
+      "name": "Danfoss",
+      "logo": "/CompanyLogos/Danfoss-logo.png",
+      "enabled": true
+    },
+    {
+      "name": "Mitsubishi",
+      "logo": "/CompanyLogos/Mitsubishi-logo.png",
+      "enabled": true
+    },
+    {
+      "name": "Delta",
+      "logo": "/CompanyLogos/delta-logo.jpg",
+      "enabled": true
+    },
+    {
+      "name": "BCH",
+      "logo": "/CompanyLogos/BCH-logo.png",
+      "enabled": true
+    },
+    {
+      "name": "C&S Electric",
+      "logo": "/CompanyLogos/C&Selectric-logo.png",
+      "enabled": true
+    },
+    {
+      "name": "Finolex",
+      "logo": "/CompanyLogos/Finolex-Logo.jpg",
+      "enabled": true
+    },
+    {
+      "name": "Polycab",
+      "logo": "/CompanyLogos/POLYCAB-logo.png",
+      "enabled": true
+    },
+    {
+      "name": "RR Kabel",
+      "logo": "/CompanyLogos/RR-logo.jpeg",
+      "enabled": true
+    },
+    {
+      "name": "L&T",
+      "logo": "/CompanyLogos/L&T-logo.png",
+      "enabled": true
+    },
+    {
+      "name": "Neptune",
+      "logo": "/CompanyLogos/Neptune-Logo.png",
+      "enabled": true
+    }
+  ]
+}
+
